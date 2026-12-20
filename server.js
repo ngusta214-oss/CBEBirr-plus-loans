@@ -634,4 +634,3 @@ app.get("*", (_req, res) => {
 app.listen(PORT, () => {
   console.log(`CBE LOANS CREDIT server running at http://localhost:${PORT}`);
 });
-
